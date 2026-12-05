@@ -1,12 +1,20 @@
 # DownscalingAlbedoOpt
 
+[![Version](https://img.shields.io/badge/version-1.0-blue)](https://github.com/nikolukac/DownscalingAlbedoOpt/releases/tag/v1.0)
+[![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-lightgrey)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
+
+[![DOI Remote Sensing 2025](https://img.shields.io/badge/DOI-10.3390%2Frs17081366-blue)](https://doi.org/10.3390/rs17081366)
+
+**Version 1.0**
+
 Downscaling of satellite broadband albedo to 1 m with an optimization-based approach.
 
 > N. Lukač, D. Mongus, M. Bizjak. **Optimization-Based Downscaling of Satellite-Derived Isotropic Broadband Albedo to High Resolution.** *Remote Sensing* 17(8), 1366, 2025. https://doi.org/10.3390/rs17081366
 
 Steps 4 to 6 below provide slight improvements of the downscaling algorithm. Equation numbers in the code refer to the paper.
 
-![Example: Maribor, Slovenia](example/output/example.png)
+![Example: Maribor, Slovenia](example/preview.avif)
 
 ## How it works
 
