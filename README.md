@@ -10,9 +10,7 @@
 
 Downscaling of satellite broadband albedo to 1 m with an optimization-based approach.
 
-> N. Lukač, D. Mongus, M. Bizjak. **Optimization-Based Downscaling of Satellite-Derived Isotropic Broadband Albedo to High Resolution.** *Remote Sensing* 17(8), 1366, 2025. https://doi.org/10.3390/rs17081366
-
-Steps 4 to 6 below provide slight improvements of the downscaling algorithm. Equation numbers in the code refer to the paper.
+Steps 4 to 6 below provide slight improvements of the downscaling algorithm. Equation numbers in the code refer to the paper (see [Citation](#citation)).
 
 ![Example: Maribor, Slovenia](example/preview.avif)
 
