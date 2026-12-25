@@ -126,6 +126,12 @@ This work was funded by the Slovenian Research and Innovation Agency (ARIS): res
 
 ## Citation
 
+**APA**
+
+Lukač, N., Mongus, D., & Bizjak, M. (2025). Optimization-based downscaling of satellite-derived isotropic broadband albedo to high resolution. *Remote Sensing*, *17*(8), Article 1366. https://doi.org/10.3390/rs17081366
+
+**BibTeX**
+
 ```bibtex
 @article{Lukac2025albedo,
   author  = {Luka{\v{c}}, Niko and Mongus, Domen and Bizjak, Marko},
